@@ -159,7 +159,7 @@ PYBIND11_MODULE(er4_python_wrapper, m) {
     m.def("enableFrontEndResetDenoiser", &er4CommLib::enableFrontEndResetDenoiser);
     m.def("resetDevice", &er4CommLib::resetDevice);
     m.def("holdDeviceReset", &er4CommLib::holdDeviceReset);
-//  m.def("resetDigitalOffsetCompensation", &er4CommLib::resetDigitalOffsetCompensation)
+    m.def("resetDigitalOffsetCompensation", &er4CommLib::resetDigitalOffsetCompensation);
     m.def("sendCommands", &er4CommLib::sendCommands);
     m.def("selectVoltageProtocol", &er4CommLib::selectVoltageProtocol);
     m.def("applyVoltageProtocol", &er4CommLib::applyVoltageProtocol);
