@@ -158,6 +158,7 @@ PYBIND11_MODULE(er4_python_wrapper, m) {
     m.def("turnLedOn", &er4CommLib::turnLedOn);
     m.def("enableFrontEndResetDenoiser", &er4CommLib::enableFrontEndResetDenoiser);
     m.def("resetDevice", &er4CommLib::resetDevice);
+    m.def("resetDeviceAndWaitTrigger", &er4CommLib::resetDeviceAndWaitTrigger);
     m.def("holdDeviceReset", &er4CommLib::holdDeviceReset);
     m.def("resetDigitalOffsetCompensation", &er4CommLib::resetDigitalOffsetCompensation);
     m.def("sendCommands", &er4CommLib::sendCommands);
